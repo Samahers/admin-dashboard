@@ -1,2 +1,5 @@
 # admin-dashboard
-creating a dashboard but now I'm equipped with grid knowledge -
+this project is about making a dashboard with a provided design 
+relying heavily on grids to make the right layout ! 
+
+the design is the file "dashboard-project.png"

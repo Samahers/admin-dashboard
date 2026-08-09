@@ -6,36 +6,15 @@
     font-family: "Roboto", sans-serif;
 }
 
+a, a:visited{
+    text-decoration: none;
+}
 
 html, body {
     height: 100%;
     background-color: rgb(210, 213, 216);
 }
 
-img[src$=".svg"]{
-    filter: brightness(0) invert(1);
-    width: 1.3rem;
-    height: 1.3rem;
-}
-
-img[src$="dashboard.svg"]{
-    width: 3rem;
-    height: 3rem;
-}
-
-img[src$="dashboard.svg"] + div{
-    font-size: large;
-    font-weight: 600;
-}
-
-.span{
-    display: flex;
-}
-
-.span div {
-    color: white;
-    
-}
 
 .main-layout{
     width: 100%;
@@ -49,10 +28,56 @@ img[src$="dashboard.svg"] + div{
 }
 
 .sidebar{
-
     grid-column: 1;
     background-color: rgb(255, 137, 186);
 }
+
+
+
+img[src$=".svg"]{
+    filter: brightness(0) invert(1);
+    width: 1.3rem;
+    height: 1.3rem;
+    margin: 0 20px;
+}
+
+img[src$="dashboard.svg"]{
+    width: 3rem;
+    height: 3rem;
+    margin: 0 5px 0 10px ;
+}
+
+img[src$="dashboard.svg"] + div{
+    font-size: large;
+    font-weight: 600;
+    margin: 15px 0;
+
+}
+
+.span{
+    display: flex;
+    margin: 15px 0px;
+    
+}
+
+.span:hover {
+    text-shadow: 1px 1px 1px rgb(121, 14, 82);
+}
+
+.span div {
+    color: white;
+    
+}
+
+.users-buttons{
+    margin-top: 30px;
+
+}
+
+.misc{
+    margin-top: 50px;
+}
+
 
 .main-content{
 
